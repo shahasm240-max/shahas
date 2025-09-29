@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tmax</title>
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Tmax</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+             
+
+
+          </ul>
+
+          <div class="d-flex align-items-center">
+            <button id="cartBtn" class="btn btn-outline-light position-relative me-2" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas">
+              <i class="fa fa-shopping-cart"></i>
+              <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+            </button>
+            <a class="btn btn-primary" href="#checkout">Checkout</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="bg-primary text-white text-center py-5">
+      <div class="container">
+        <h1 class="display-5">Welcome to <b>TMAX</b></h1>
+        <p class="lead">the best quality prodect</p>
+        <a href="#products" class="btn btn-light btn-lg">Shop Now</a>
+      </div>
+    </header>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">premium Products</h2>
+
+        <div class="row g-4" id="productGrid">
+          <!-- Product Card Example -->
+          <!-- Keep these product cards or replace with dynamic server-side data -->
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p1" data-name="Classic Watch" data-price="49.99" data-img="https://picsum.photos/seed/watch/500/400">
+              <img src="Gemini_Generated_Image_rubo1hrubo1hrubo.png" class="card-img-top" alt="Classic Watch">
+              
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">anime printed</h5>
+                <p class="card-text text-muted mb-2">Elegant everyday tshirts.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹499.99</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p2" data-name="nature printed tshirt" data-price="₹1450" data-img="https://picsum.photos/seed/headphone/500/400">
+              <img src="Gemini_Generated_Image_76eun276eun276eu.png" class="card-img-top" alt="pants">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title"><b>primium pants</b></h5>
+                <p class="card-text text-muted mb-2">Immersive quality experience.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹1450.50</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p3" data-name="primum watch" data-price="₹1299.00" data-img="Gemini_Generated_Image_8plx568plx568plx.png">
+              <img src="Gemini_Generated_Image_8plx568plx568plx.png" class="card-img-top" alt="watch">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title"><b>primium watch</b></h5>
+                <p class="card-text text-muted mb-2">Slim & durable.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹799.00</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p3" data-name="Leather jacket" data-price="₹1299.00" data-img="Gemini_Generated_Image_vfdvq9vfdvq9vfdv.png">
+              <img src="Gemini_Generated_Image_vfdvq9vfdvq9vfdv.png" class="card-img-top" alt="jacket">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Leather jacket</h5>
+                <p class="card-text text-muted mb-2">Slim & durable.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹1299.00</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+             
+           <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p3" data-name="primium shoe" data-price="₹1499.00" data-img="Gemini_Generated_Image_w0vpdsw0vpdsw0vp.png">
+              <img src="Gemini_Generated_Image_w0vpdsw0vpdsw0vp.png " class="card-img-top" alt="shoe">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title"><b>primium shoe</b></h5>
+                <p class="card-text text-muted mb-2">Slim & durable.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹1499.00</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+ <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p3" data-name="sunglass" data-price="₹599.00" data-img="https://picsum.photos/seed/wallet/500/400">
+              <img src="Gemini_Generated_Image_yhkdxlyhkdxlyhkd (1).png" class="card-img-top" alt="sunglass">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title"><b>sunglass</b></h5>
+                <p class="card-text text-muted mb-2">premium quality</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹599.00</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+ <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p3" data-name="primium cap" data-price="₹250.00" data-img="Gemini_Generated_Image_2xmxeg2xmxeg2xmx.png">
+              <img src="Gemini_Generated_Image_2xmxeg2xmxeg2xmx.png" class="card-img-top" alt="cap">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Leather jacket</h5>
+                <p class="card-text text-muted mb-2">confertable&durable.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹259.00</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Add more cards as needed -->
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card h-100" data-id="p4" data-name="primium shirt" data-price="₹1199.99" data-img="https://picsum.photos/seed/sun/500/400">
+              <img src="Gemini_Generated_Image_9pmcqy9pmcqy9pmc.png" class="card-img-top" alt="premium shirt">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">premium shirt</h5>
+                <p class="card-text text-muted mb-2">UV protected style.</p>
+                <div class="mt-auto d-flex justify-content-between align-items-center">
+                  <strong class="price">₹1199.99</strong>
+                  <div>
+                    <button class="btn btn-sm btn-outline-primary me-1 quickview">Quick View</button>
+                    <button class="btn btn-sm btn-primary add-to-cart">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CHECKOUT FORM -->
+    <section id="checkout" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Checkout</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <form id="checkoutForm">
+              <div class="mb-3">
+                <label class="form-label">Full name</label>
+                <input required class="form-control" name="name" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input required type="email" class="form-control" name="email" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Address</label>
+                <textarea required class="form-control" name="address"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Place Order</button>
+            </form>
+          </div>
+
+          <div class="col-md-6">
+            <h5>Order Summary</h5>
+            <div id="miniSummary" class="p-3 border rounded bg-white">
+              <p>No items in cart.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-3 bg-dark text-white">
+      <div class="container text-center">
+        <small>© 2025 <b>Tmax</b> feel the quality</small>
+      </div>
+    </footer>
+
+    <!-- CART OFFCANVAS -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Your Cart</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <div id="cartItems" class="mb-3 overflow-auto" style="max-height:50vh;">
+          <p class="text-muted">Cart is empty.</p>
+        </div>
+
+        <div class="mt-auto">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <strong>Total:</strong>
+            <strong id="cartTotal">₹0.00</strong>
+          </div>
+          <div class="d-grid gap-2">
+            <a href="#checkout" class="btn btn-primary" data-bs-dismiss="offcanvas">Proceed to Checkout</a>
+            <button id="clearCart" class="btn btn-outline-danger">Clear Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT QUICK VIEW MODAL -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalTitle" class="modal-title"></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <img id="modalImage" src="" class="img-fluid rounded" alt="">
+              </div>
+              <div class="col-md-6">
+                <h4 id="modalPrice"></h4>
+                <p id="modalDesc" class="text-muted">Product description goes here.</p>
+                <div class="d-flex gap-2 align-items-center">
+                  <label class="mb-0">Qty</label>
+                  <input id="modalQty" type="number" min="1" value="1" class="form-control w-25">
+                </div>
+                <div class="mt-3">
+                  <button id="modalAddBtn" class="btn btn-primary">Add to cart</button>
+                  <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>  
+    </div>
+
+    <!-- Bootstrap JS & dependencies (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
